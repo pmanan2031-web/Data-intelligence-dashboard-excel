@@ -1,14 +1,17 @@
 # 📊 SALES DATA INTELLIGENCE
 
-### From Raw Transactions to Business Insights — Advanced Microsoft Excel Analytics
+\<h3 align="center">From Raw Transactions to Business Insights — Advanced Microsoft Excel Analytics\</h3>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Microsoft%20Excel-Advanced%20Analytics-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-Advanced%20Analytics-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Data%20Analysis-Sales%20Intelligence-blue?style=for-the-badge](https://img.shields.io/badge/Data%20Analysis-Sales%20Intelligence-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Business%20Intelligence-Reporting-orange?style=for-the-badge](https://img.shields.io/badge/Business%20Intelligence-Reporting-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Project-Completed-success?style=for-the-badge](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/DATA_ANALYSIS-0078D4?style=for-the-badge](https://img.shields.io/badge/DATA_ANALYSIS-0078D4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/BUSINESS_INTELLIGENCE-FF8C00?style=for-the-badge](https://img.shields.io/badge/BUSINESS_INTELLIGENCE-FF8C00?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-2EA44F?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2EA44F?style=for-the-badge)" /> \</p>
 
-\<p align="center">   \<b>End-to-End Sales Analysis, What-If Analysis, Pivot Tables & Interactive Excel Dashboards\</b> \</p>
+\<p align="center">
+&#x20; \<b>End-to-End Sales Analysis | Pivot Tables | What-If Analysis | Excel Dashboard\</b>
+\</p>
 
 ---
 
 ## 🚀 Project Overview
+
 
 **Sales Data Intelligence** is a Microsoft Excel-based data analytics project designed to transform raw sales transactions into meaningful business insights.
 
