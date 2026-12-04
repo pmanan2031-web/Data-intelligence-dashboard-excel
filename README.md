@@ -1,12 +1,13 @@
 # 📊 SALES DATA INTELLIGENCE
 
-\<h3 align="center">From Raw Transactions to Business Insights — Advanced Microsoft Excel Analytics\</h3>
+### From Raw Transactions to Business Insights — Advanced Microsoft Excel Analytics
 
-<p align="center">   <img src="[https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)" />   <img src="[https://img.shields.io/badge/DATA_ANALYSIS-0078D4?style=for-the-badge](https://img.shields.io/badge/DATA_ANALYSIS-0078D4?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/BUSINESS_INTELLIGENCE-FF8C00?style=for-the-badge](https://img.shields.io/badge/BUSINESS_INTELLIGENCE-FF8C00?style=for-the-badge)" />   <img src="[https://img.shields.io/badge/STATUS-COMPLETED-2EA44F?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2EA44F?style=for-the-badge)" /> \</p>
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-0078D4?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-FF8C00?style=for-the-badge)
+![Project Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
-<p align="center">
-&#x20; \<b>End-to-End Sales Analysis | Pivot Tables | What-If Analysis | Excel Dashboard\</b>
-</p>
+**End-to-End Sales Analysis | Pivot Tables | What-If Analysis | Excel Dashboard**
 
 ---
 
